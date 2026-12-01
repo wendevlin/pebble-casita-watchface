@@ -1,7 +1,7 @@
 {
   "name": "casita-watchface",
   "author": "wendevlin",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "A cheerful Casita watchface with live badges for weather, steps, date, battery, and Home Assistant temperature — expressions change throughout the day.",
   "keywords": [
     "pebble-app"
