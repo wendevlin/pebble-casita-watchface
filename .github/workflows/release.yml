@@ -4,6 +4,9 @@ on:
   release:
     types: [published]
 
+permissions:
+  contents: write # gh release upload
+
 jobs:
   build:
     name: Build & Attach .pbw
