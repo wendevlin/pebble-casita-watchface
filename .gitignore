@@ -30,3 +30,6 @@ report.*.json
 # OS / editor cruft
 .DS_Store
 *.swp
+
+# Python bytecode cache
+__pycache__/
